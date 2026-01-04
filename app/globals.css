@@ -1,0 +1,40 @@
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --color-bg-primary: #B6C2D9;
+  --color-text-primary: #272932;
+  --color-text-secondary: #828489;
+  --color-accent-blue: #4D7EA8;
+  --color-accent-mauve: #9E90A2;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Hide Next.js logo/watermark */
+[data-nextjs-toast],
+[data-nextjs-dialog],
+.__next-dev-overlay,
+#__next-build-watcher,
+.nextjs-toast-root {
+  display: none !important;
+}
+
+/* Hide any logo in bottom left */
+img[src*="next.svg"],
+img[src*="vercel.svg"],
+a[href*="vercel"] {
+  display: none !important;
+}

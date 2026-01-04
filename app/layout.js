@@ -1,0 +1,19 @@
+import "./globals.css";
+
+export const metadata = {
+  title: "Todo List App",
+  description: "A simple todo list application",
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body style={{ 
+        WebkitFontSmoothing: 'antialiased',
+        MozOsxFontSmoothing: 'grayscale'
+      }}>
+        {children}
+      </body>
+    </html>
+  );
+}
